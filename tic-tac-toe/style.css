@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #4e8397;
+    text-align: center;
+}
+
+main{
+    margin-bottom: 2rem;
+}
+#h{
+    font-size: 8vmin;
+    color: #000000;
+    font-family: "EB Garamond", serif;
+}
+.container {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    margin-top: 2rem;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    background-color: #d5cabd;
+    border: none;
+    color: #845ec2;
+    border-radius: 1rem;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.2);
+    font-size: 8vmin;
+}
+
+.msgcontainer{
+    margin-top: 1rem;
+    display: flex;
+    height: 90vh;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+#msg{
+    font-size: 8vmin;
+    color: yellow;
+    font-family: "EB Garamond", serif;
+}
+.hide{
+    display: none;
+}
+ #newgame{
+    padding: 1rem;
+    background-color: black;
+    border: none;
+    color: white;
+    border-radius: 2vmin;
+    font-size: 3vmin;
+ }
+
+ #rstgame{
+    padding: 1rem;
+    background-color: black;
+    border: none;
+    color: white;
+    border-radius: 2vmin;
+    font-size: 3vmin;
+    margin-top: 1rem;
+ }

@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.heading{
+    padding: 2rem;
+    background-color: #030048;
+    color: white;
+    text-align: center;
+    word-spacing: 1rem;
+}
+body{
+    text-align: center;
+}
+.container{
+    margin-bottom: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+}
+.choices{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+    gap: 3rem;
+}
+.choice {
+    height: 165px;
+    width: 165px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6rem;
+    border: none;
+}
+.choice:hover{
+    border: 6px solid black;
+    cursor: pointer;
+}
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 6rem;
+}
+
+.score-board{
+    /* margin-top: 6rem;     fir kruga hisaab se */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+}
+.user , .comp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 6px;
+}
+#user-score , #comp-score{
+    font-size: 4rem;
+}
+p{
+    font-size: 2rem;
+}
+.result{
+    width: 90%;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+#result{
+    font-size: clamp(1rem, 4vw, 2rem);
+    padding: 0.8rem 1rem;
+    border-radius: 10px;
+    color: white;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+.hide{
+    display: none;
+}
+#btn{
+    
+    border: none;
+    background-color: rgb(0 2 96);
+    color: white;
+    padding: 1.1rem ;
+    border-radius: 1rem;
+    font-size: 20px;
+}
+#btn:hover{
+    background-color: rgb(1, 3, 126);
+    cursor: pointer;
+}
+#btn:active{
+    background-color: rgb(0 2 96);
+    color: white;
+    border: 2px solid rgb(0 2 96);
+}
